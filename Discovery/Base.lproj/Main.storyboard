@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Login View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController storyboardIdentifier="LoginViewController" id="BYZ-38-t0r" customClass="LoginViewController" customModule="Discovery" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="antenna.radiowaves.left.and.right" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="app-icon-imageview">
+                                <rect key="frame" x="146.66666666666666" y="250.33333333333334" width="100" height="97.333333333333286"/>
+                                <color key="tintColor" systemColor="systemBlueColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="100" id="login-icon-height"/>
+                                    <constraint firstAttribute="width" constant="100" id="login-icon-width"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Discovery" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="login-title-label">
+                                <rect key="frame" x="40" y="369" width="313" height="41"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="34"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Find AirPlay devices on your network" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="login-subtitle-label">
+                                <rect key="frame" x="40" y="426" width="313" height="20.333333333333314"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ta4-Dz-l8W">
+                                <rect key="frame" x="60" y="506.33333333333326" width="273" height="54"/>
+                                <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="login-button-height"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="Login with OAuth">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBounds" value="NO"/>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowRadius">
+                                        <integer key="value" value="8"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowOpacity">
+                                        <real key="value" value="0.20000000000000001"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="size" keyPath="layer.shadowOffset">
+                                        <size key="value" width="0.0" height="4"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="layer.shadowColor">
+                                        <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="handleLogin:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Yde-tR-Y5F"/>
+                                </connections>
+                            </button>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="m1O-K4-cLs">
+                                <rect key="frame" x="178" y="590.33333333333337" width="37" height="37"/>
+                                <color key="color" systemColor="systemBlueColor"/>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="m1O-K4-cLs" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="login-activity-centerX"/>
+                            <constraint firstItem="m1O-K4-cLs" firstAttribute="top" secondItem="Ta4-Dz-l8W" secondAttribute="bottom" constant="30" id="login-activity-top"/>
+                            <constraint firstItem="Ta4-Dz-l8W" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="60" id="login-button-leading"/>
+                            <constraint firstItem="Ta4-Dz-l8W" firstAttribute="top" secondItem="login-subtitle-label" secondAttribute="bottom" constant="60" id="login-button-top"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Ta4-Dz-l8W" secondAttribute="trailing" constant="60" id="login-button-trailing"/>
+                            <constraint firstItem="app-icon-imageview" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="login-icon-centerX"/>
+                            <constraint firstItem="app-icon-imageview" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" constant="-127" id="login-icon-centerY"/>
+                            <constraint firstItem="login-subtitle-label" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="40" id="login-subtitle-leading"/>
+                            <constraint firstItem="login-subtitle-label" firstAttribute="top" secondItem="login-title-label" secondAttribute="bottom" constant="16" id="login-subtitle-top"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="login-subtitle-label" secondAttribute="trailing" constant="40" id="login-subtitle-trailing"/>
+                            <constraint firstItem="login-title-label" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="40" id="login-title-leading"/>
+                            <constraint firstItem="login-title-label" firstAttribute="top" secondItem="app-icon-imageview" secondAttribute="bottom" constant="20" id="login-title-top"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="login-title-label" secondAttribute="trailing" constant="40" id="login-title-trailing"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="activityIndicator" destination="m1O-K4-cLs" id="tyf-uC-LYA"/>
+                        <outlet property="loginButton" destination="Ta4-Dz-l8W" id="e6b-oa-jH9"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="139" y="131"/>
+        </scene>
+        <!--Discovery-->
+        <scene sceneID="discovery-scene">
+            <objects>
+                <viewController storyboardIdentifier="DiscoveryViewController" id="discovery-vc" customClass="DiscoveryViewController" customModule="Discovery" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="discovery-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="insetGrouped" separatorStyle="default" rowHeight="80" estimatedRowHeight="-1" sectionHeaderHeight="18" estimatedSectionHeaderHeight="-1" sectionFooterHeight="18" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="discovery-tableview">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="DiscoveryCell" rowHeight="80" id="discovery-cell" customClass="DiscoveryTableViewCell" customModule="Discovery" customModuleProvider="target">
+                                        <rect key="frame" x="20" y="55.333332061767578" width="353" height="80"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="discovery-cell" id="cell-content">
+                                            <rect key="frame" x="0.0" y="0.0" width="322.66666666666669" height="80"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Device Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="device-name-label">
+                                                    <rect key="frame" x="16" y="11.999999999999998" width="290.66666666666669" height="20.333333333333329"/>
+                                                    <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="192.168.1.1" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cell-ip-address-label">
+                                                    <rect key="frame" x="16" y="40.333333333333336" width="70" height="17"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cell-status-indicator">
+                                                    <rect key="frame" x="224" y="43" width="12" height="12"/>
+                                                    <color key="backgroundColor" systemColor="systemGreenColor"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="12" id="cell-indicator-height"/>
+                                                        <constraint firstAttribute="width" constant="12" id="cell-indicator-width"/>
+                                                    </constraints>
+                                                </view>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Reachable" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cell-status-label">
+                                                    <rect key="frame" x="241.99999999999997" y="41" width="64.666666666666657" height="15.666666666666664"/>
+                                                    <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13"/>
+                                                    <color key="textColor" systemColor="systemGreenColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="cell-status-indicator" firstAttribute="centerY" secondItem="cell-ip-address-label" secondAttribute="centerY" id="cell-indicator-centerY"/>
+                                                <constraint firstItem="cell-status-indicator" firstAttribute="trailing" secondItem="cell-status-label" secondAttribute="leading" constant="-6" id="cell-indicator-trailing"/>
+                                                <constraint firstItem="cell-ip-address-label" firstAttribute="leading" secondItem="cell-content" secondAttribute="leading" constant="16" id="cell-ip-leading"/>
+                                                <constraint firstItem="cell-ip-address-label" firstAttribute="top" secondItem="device-name-label" secondAttribute="bottom" constant="8" id="cell-ip-top"/>
+                                                <constraint firstItem="device-name-label" firstAttribute="leading" secondItem="cell-content" secondAttribute="leading" constant="16" id="cell-name-leading"/>
+                                                <constraint firstItem="device-name-label" firstAttribute="top" secondItem="cell-content" secondAttribute="top" constant="12" id="cell-name-top"/>
+                                                <constraint firstAttribute="trailing" secondItem="device-name-label" secondAttribute="trailing" constant="16" id="cell-name-trailing"/>
+                                                <constraint firstItem="cell-status-label" firstAttribute="centerY" secondItem="cell-ip-address-label" secondAttribute="centerY" id="cell-status-centerY"/>
+                                                <constraint firstAttribute="trailing" secondItem="cell-status-label" secondAttribute="trailing" constant="16" id="cell-status-trailing"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="deviceNameLabel" destination="device-name-label" id="device-name-outlet"/>
+                                            <outlet property="ipAddressLabel" destination="cell-ip-address-label" id="ip-address-outlet"/>
+                                            <outlet property="statusIndicator" destination="cell-status-indicator" id="status-indicator-outlet"/>
+                                            <outlet property="statusLabel" destination="cell-status-label" id="status-label-outlet"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="discovery-vc" id="UIE-sl-YdD"/>
+                                    <outlet property="delegate" destination="discovery-vc" id="O9F-Io-Jng"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="discovery-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="discovery-tableview" firstAttribute="bottom" secondItem="discovery-view" secondAttribute="bottom" id="disc-table-bottom"/>
+                            <constraint firstItem="discovery-tableview" firstAttribute="leading" secondItem="discovery-safe-area" secondAttribute="leading" id="disc-table-leading"/>
+                            <constraint firstItem="discovery-tableview" firstAttribute="top" secondItem="discovery-view" secondAttribute="top" id="disc-table-top"/>
+                            <constraint firstItem="discovery-tableview" firstAttribute="trailing" secondItem="discovery-safe-area" secondAttribute="trailing" id="disc-table-trailing"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Discovery" id="discovery-nav-item"/>
+                    <connections>
+                        <outlet property="tableView" destination="discovery-tableview" id="qfc-lt-1kP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="discovery-first-responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1050" y="131"/>
+        </scene>
+        <!--Details-->
+        <scene sceneID="detail-scene">
+            <objects>
+                <viewController storyboardIdentifier="DetailViewController" id="detail-vc" customClass="DetailViewController" customModule="Discovery" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="detail-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="card-view">
+                                <rect key="frame" x="20" y="138" width="353" height="200"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="globe" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="globe-icon">
+                                        <rect key="frame" x="151.66666666666666" y="20.666666666666668" width="50" height="48.666666666666657"/>
+                                        <color key="tintColor" systemColor="systemBlueColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="detail-globe-height"/>
+                                            <constraint firstAttribute="width" constant="50" id="detail-globe-width"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fetching IP..." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="detail-ip-label">
+                                        <rect key="frame" x="20" y="90" width="313" height="24"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="detail-activity">
+                                        <rect key="frame" x="166.66666666666666" y="134" width="20" height="20"/>
+                                        <color key="color" systemColor="systemBlueColor"/>
+                                    </activityIndicatorView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="detail-activity" firstAttribute="centerX" secondItem="card-view" secondAttribute="centerX" id="detail-activity-centerX"/>
+                                    <constraint firstItem="detail-activity" firstAttribute="top" secondItem="detail-ip-label" secondAttribute="bottom" constant="20" id="detail-activity-top"/>
+                                    <constraint firstAttribute="height" constant="200" id="detail-card-height"/>
+                                    <constraint firstItem="globe-icon" firstAttribute="centerX" secondItem="card-view" secondAttribute="centerX" id="detail-globe-centerX"/>
+                                    <constraint firstItem="globe-icon" firstAttribute="top" secondItem="card-view" secondAttribute="top" constant="20" id="detail-globe-top"/>
+                                    <constraint firstItem="detail-ip-label" firstAttribute="leading" secondItem="card-view" secondAttribute="leading" constant="20" id="detail-ip-leading"/>
+                                    <constraint firstItem="detail-ip-label" firstAttribute="top" secondItem="globe-icon" secondAttribute="bottom" constant="20" id="detail-ip-top"/>
+                                    <constraint firstAttribute="trailing" secondItem="detail-ip-label" secondAttribute="trailing" constant="20" id="detail-ip-trailing"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="16"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="details-card">
+                                <rect key="frame" x="20" y="358" width="353" height="250"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Location Details" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="detail-details-title">
+                                        <rect key="frame" x="20" y="20" width="313" height="20.333333333333332"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="detail-details-label">
+                                        <rect key="frame" x="20" y="56.3333333333333" width="313" height="173.66666666666663"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="detail-details-label" secondAttribute="bottom" constant="20" id="detail-details-bottom"/>
+                                    <constraint firstAttribute="height" constant="250" id="detail-details-card-height"/>
+                                    <constraint firstItem="detail-details-label" firstAttribute="leading" secondItem="details-card" secondAttribute="leading" constant="20" id="detail-details-leading"/>
+                                    <constraint firstItem="detail-details-label" firstAttribute="top" secondItem="detail-details-title" secondAttribute="bottom" constant="16" id="detail-details-top"/>
+                                    <constraint firstAttribute="trailing" secondItem="detail-details-label" secondAttribute="trailing" constant="20" id="detail-details-trailing"/>
+                                    <constraint firstItem="detail-details-title" firstAttribute="leading" secondItem="details-card" secondAttribute="leading" constant="20" id="detail-title-leading"/>
+                                    <constraint firstItem="detail-details-title" firstAttribute="top" secondItem="details-card" secondAttribute="top" constant="20" id="detail-title-top"/>
+                                    <constraint firstAttribute="trailing" secondItem="detail-details-title" secondAttribute="trailing" constant="20" id="detail-title-trailing"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="16"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="detail-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="card-view" firstAttribute="leading" secondItem="detail-safe-area" secondAttribute="leading" constant="20" id="detail-card-leading"/>
+                            <constraint firstItem="card-view" firstAttribute="top" secondItem="detail-safe-area" secondAttribute="top" constant="20" id="detail-card-top"/>
+                            <constraint firstItem="detail-safe-area" firstAttribute="trailing" secondItem="card-view" secondAttribute="trailing" constant="20" id="detail-card-trailing"/>
+                            <constraint firstItem="details-card" firstAttribute="leading" secondItem="detail-safe-area" secondAttribute="leading" constant="20" id="detail-details-card-leading"/>
+                            <constraint firstItem="details-card" firstAttribute="top" secondItem="card-view" secondAttribute="bottom" constant="20" id="detail-details-card-top"/>
+                            <constraint firstItem="detail-safe-area" firstAttribute="trailing" secondItem="details-card" secondAttribute="trailing" constant="20" id="detail-details-card-trailing"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Details" id="detail-nav-item"/>
+                    <connections>
+                        <outlet property="activityIndicator" destination="detail-activity" id="activity-outlet"/>
+                        <outlet property="detailsLabel" destination="detail-details-label" id="details-outlet"/>
+                        <outlet property="ipLabel" destination="detail-ip-label" id="ip-outlet"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="detail-first-responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1961" y="131"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="antenna.radiowaves.left.and.right" catalog="system" width="128" height="111"/>
+        <image name="globe" catalog="system" width="128" height="123"/>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemGroupedBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.53333333333333333" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156862745098" green="0.7803921568627451" blue="0.34901960784313724" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGroupedBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
